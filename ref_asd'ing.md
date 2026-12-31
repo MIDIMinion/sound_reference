@@ -1,7 +1,7 @@
 # An ASD's Guide to ASD'ing - Reference Notes
 
 ## Are you an Off-Braodway Assistant or Associate Designer?!
-~~Take a look at [OBADAG's](https://www.assistantdesign.org/) website about USA 829's CBA.~~ IATSE Local USA 829 has a collective bargaining agreement with the Off-Broadway League If you're doing a show at an Off-Croadway League theater as an assistant or associate, you have access to better working conditions and stronger workplace protections when you work under the USA 829 CBA. You can work under the CBA before you're a member, and you also may be able to join 829's Member Candidate Program. For more information about the USA 829 CBA, [visit the USA 829 Assistant Designer Resources page](https://www.usa829.org/Contracts/Assistant-Designer-Resources#offbroadway)
+~~Take a look at [OBADAG's](https://www.assistantdesign.org/) website about USA 829's CBA.~~ IATSE Local USA 829 has a collective bargaining agreement with the Off-Broadway League. If you're doing a show at an Off-Croadway League theater as an assistant or associate, you have access to better working conditions and stronger workplace protections when you work under the USA 829 CBA. You can work under the CBA before you're a member, and you also may be able to join 829's Member Candidate Program. For more information about the USA 829 CBA, [visit the USA 829 Assistant Designer Resources page](https://www.usa829.org/Contracts/Assistant-Designer-Resources#offbroadway)
 
 ## Initial Talks with the Designer
 
